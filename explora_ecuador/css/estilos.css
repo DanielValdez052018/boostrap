@@ -1,0 +1,134 @@
+:root {
+  --azul-marino: #1D2D5B;      /* Títulos, textos fuertes y footer */
+  --naranja-vivido: #FF9E00;   /* Botón "Reservar Ahora" y acentos */
+  --coral-vivido: #FF5A5F;     /* Botón "Explorar Destinos" */
+  --verde-selva: #10B981;      /* Tarjeta Amazonía y botones */
+  --azul-celeste: #00B4D8;     /* Tarjeta Galápagos y botones */
+  --amarillo-oro: #F59E0B;     /* Tarjeta Quito y botones */
+  --fondo-suave: #F8FAFC;      /* Fondo general */
+  --blanco: #FFFFFF;
+  --borde-tarjeta: rgba(0, 0, 0, 0.08);
+  --sombra-suave: 0 10px 25px rgba(0, 0, 0, 0.06);
+  --sombra-fuerte: 0 12px 30px rgba(0, 0, 0, 0.12);
+  --texto-gris: #778285; 
+}
+
+/*estilos cabecera y navegacion*/
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color:var(--blanco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    display: flex;
+
+    height: 38px;
+    object-fit: contain;
+}
+
+.logo-texto{
+    display: flex;
+    flex-direction:column;
+    line-height: 1;
+}
+
+.logo-texto strong{
+    font-size: 1rem;
+    color: var(--azul-marino)
+}
+
+.logo-texto span{
+    font-size: 0.78rem;
+    color: var(--texto-gris);
+}
+
+.menu{
+    display: flex;
+    gap: 28px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--azul-marino);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.btn-reservar{
+    background-color: var(--naranja-vivido);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/*diseño 2 columnas HERO*/
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 45px 8%;
+}
+
+.hero-texto{
+    flex: 1;
+}
+
+.hero-texto h1{
+    font-size: 2.6rem;
+    line-height: 1.15;
+    color: var(--azul-marino);
+    margin-bottom: 16px;
+}
+
+.hero-texto p{
+    font-size: 1.05rem;
+    color: var(--texto-gris);
+    margin-bottom: 26px;
+}
+
+.btn-explorar{
+    background-color: var(--coral-vivido);
+    color: var(--blanco);
+    border: none;
+    padding: 13px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0px6px 16px rgb(255, 90, 95, 0.35);
+}
+
+.hero-imagen{
+    flex: 1.15;
+}
+
+.hero-imagen img{
+    width: 500px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+}
+
+.final{
+    background-color:var(--azul-marino) ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 4px solid var(--amarillo-oro);
+    padding: 18px 8%; 
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: var(--blanco);
+}
+.uno,.dos{
+    margin: 0;
+}
+
